@@ -1,8 +1,8 @@
-IP Addressing Plan
+# IP Addressing Plan
 
 This document lists the IP addresses used in the HQ and Rabat network.
 
-1. HQ Network
+## 1. HQ Network
 
 | Device    | VLAN | IP Address     | Subnet Mask     | Default Gateway |
 | --------- | ---: | -------------- | --------------- | --------------- |
@@ -13,7 +13,7 @@ This document lists the IP addresses used in the HQ and Rabat network.
 | R-HQ      |   99 | 192.168.10.129 | 255.255.255.192 | -               |
 | Server-HQ |   99 | 192.168.10.130 | 255.255.255.192 | 192.168.10.129  |
 
-2. Rabat Network
+## 2. Rabat Network
 
 | Device    | VLAN | IP Address    | Subnet Mask     | Default Gateway |
 | --------- | ---: | ------------- | --------------- | --------------- |
@@ -22,7 +22,7 @@ This document lists the IP addresses used in the HQ and Rabat network.
 | R-RABAT   |    3 | 192.168.20.65 | 255.255.255.192 | -               |
 | PC2-RABAT |    3 | 192.168.20.66 | 255.255.255.192 | 192.168.20.65   |
 
-3. WAN Connection
+## 3. WAN Connection
 
 The two routers are connected through a serial link.
 
@@ -31,7 +31,7 @@ The two routers are connected through a serial link.
 | R-HQ    | Serial0/1/0 | 10.0.0.1   | 255.255.255.252 |
 | R-RABAT | Serial0/1/0 | 10.0.0.2   | 255.255.255.252 |
 
-4. VLANs
+## 4. VLANs
 
 | VLAN ID | Name        | Location     |
 | ------: | ----------- | ------------ |
